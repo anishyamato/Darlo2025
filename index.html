@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Darlo ❤️</title>
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- css -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- AUDIO -->
+  <audio id="bgAudio" loop>
+    <source src="assets/soft_piano.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 1) SPLASH -->
+  <section id="screen-splash" class="screen active" role="dialog" aria-label="Intro">
+    <div class="card-inner splash-inner">
+      <div class="heart-wrap" aria-hidden="true">
+        <svg class="heart" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 3.99 4 6.5 4c1.74 0 3.41.81 4.5 2.09C12.09 4.81 13.76 4 15.5 4 18.01 4 20 6 20 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <div class="shadow-ellipse"></div>
+      </div>
+      <h2 class="splash-title">Preparing Something<br><span class="splash-title-strong">Special</span></h2>
+      <p class="splash-sub">For someone very special...</p>
+    </div>
+  </section>
+
+  <!-- 2) CELEBRATE -->
+  <section id="screen-celebrate" class="screen" role="dialog" aria-label="Celebrate">
+    <div class="card-inner celebrate-inner">
+      <div id="confetti-root" aria-hidden="true" style="position:relative;height:100px"></div>
+      <h1 class="celebrate-title">🎁 Time to Celebrate!</h1>
+      <p class="celebrate-sub">The countdown is over... Let's celebrate! 🎉</p>
+      <button id="btn-celebrate" class="big-gradient-btn" aria-label="Celebrate">🎁&nbsp;&nbsp;Let's Celebrate!</button>
+    </div>
+  </section>
+
+  <!-- 3) CAKE -->
+  <section id="screen-cake" class="screen" role="dialog" aria-label="Cake">
+    <div class="card-inner cake-inner">
+      <img src="assets/cake_placeholder.jpg" alt="cake" class="cake-img" onerror="this.style.display='none'">
+      <h2 class="cake-title">Happy Birthday</h2>
+      <p class="cake-sub small">Click anywhere to continue</p>
+    </div>
+  </section>
+
+  <!-- 4) MOMENTS -->
+  <section id="screen-moments" class="screen" role="dialog" aria-label="Moments">
+    <div class="card-inner moments-inner">
+      <h2 class="moments-title">Moments with You</h2>
+
+      <!-- carousel area -->
+      <!-- js will render images here (or fallback to #photo img) -->
+      <div id="momentsCarousel" class="carousel center" aria-live="polite"></div>
+
+      <!-- fallback img (older layouts) -->
+      <img id="photo" src="assets/photo1.jpg" alt="photo" style="display:none">
+
+      <div class="carousel-controls" style="margin-top:14px">
+        <button id="moments-prev" class="carousel-controls-btn">Prev</button>
+        <button id="moments-next" class="carousel-controls-btn">Next</button>
+      </div>
+
+      <div style="margin-top:14px">
+        <button id="lastBtn" class="small-gradient-btn">One Last Thing →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) LETTER -->
+  <section id="screen-letter" class="screen" role="dialog" aria-label="A special letter">
+    <div class="card-inner letter-inner">
+      <h2 class="letter-title">A Special Letter for My Darlo ❤️</h2>
+      <p class="letter-sub">Just for you, on your special day</p>
+
+      <div class="letter-card">
+        <div id="messageText" class="typed-message" tabindex="0" aria-live="polite"></div>
+      </div>
+
+      <div style="margin-top:12px">
+        <button id="btn-read-again" class="small-gradient-btn">🔁 Read Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
